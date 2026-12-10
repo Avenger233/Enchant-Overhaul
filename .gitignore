@@ -1,0 +1,32 @@
+# Gradle caches and generated build outputs
+.gradle/
+**/.gradle/
+build/
+**/build/
+
+# Local run directories and generated game/config data
+run/
+**/run/
+config/
+**/config/
+serverconfig/
+**/serverconfig/
+logs/
+crash-reports/
+
+# IDE/editor files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Java outputs
+*.class

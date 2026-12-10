@@ -1,0 +1,14 @@
+plugins { id 'java'; id 'net.minecraftforge.gradle' version '[6.0,6.2)' }
+group = 'com.avenger233.enchantoverhaul'
+version = '1.0.0'
+base { archivesName = 'enchantoverhaul-forge-1.21.1' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+minecraft {
+    mappings channel: 'official', version: '1.21.1'
+    runs {
+        client { workingDirectory project.file('run'); mods { enchantoverhaul { source sourceSets.main } } }
+        server { workingDirectory project.file('run'); args '--nogui'; mods { enchantoverhaul { source sourceSets.main } } }
+    }
+}
+dependencies { minecraft 'net.minecraftforge:forge:1.21.1-52.1.21' }
+processResources { inputs.property 'version', project.version; filesMatching('META-INF/mods.toml') { expand 'version': project.version } }

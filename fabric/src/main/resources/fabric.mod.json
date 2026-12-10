@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "enchantoverhaul",
+  "version": "${version}",
+  "name": "Enchant Overhaul",
+  "description": "Enchantment details and enchanting table enhancements.",
+  "authors": ["Avenger233"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.avenger233.enchantoverhaul.fabric.EnchantOverhaulFabric"], "client": ["com.avenger233.enchantoverhaul.fabric.EnchantOverhaulFabricClient"], "modmenu": ["com.avenger233.enchantoverhaul.fabric.EnchantOverhaulModMenu"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.1", "java": ">=21", "fabric-api": "*" },
+  "suggests": { "modmenu": "*" }
+}
