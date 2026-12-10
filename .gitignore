@@ -7,10 +7,10 @@ build/
 # Local run directories and generated game/config data
 run/
 **/run/
-config/
-**/config/
-serverconfig/
-**/serverconfig/
+/config/
+/serverconfig/
+**/run/config/
+**/run/serverconfig/
 logs/
 crash-reports/
 
